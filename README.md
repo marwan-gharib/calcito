@@ -88,7 +88,7 @@ This project serves as a **portfolio-grade application**, showcasing Flutter dev
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/calcito.git
+git clone https://github.com/marwan-gharib/calcito.git
 
 # Navigate to project directory
 cd calcito
@@ -124,7 +124,7 @@ flutter run
 **Marwan Gharib**
 Flutter Developer & Programmer
 
-* GitHub: [https://github.com/Marwan-Ghareeb](https://github.com/MarwanGhareeb)
+* GitHub: [https://github.com/marwan-gharib](https://github.com/marwan-gharib)
 * LinkedIn: [www.linkedin.com/in/marwan-gharib](https://www.linkedin.com/in/marwan-gharib)
 
 ---
